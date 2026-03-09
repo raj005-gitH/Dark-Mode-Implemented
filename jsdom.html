@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JS DOM</title>
+</head>
+<body id="body">
+    <h2 id="headingid">Student Registration Form</h2>
+
+    <form>
+        <input placeholder="Enter your name" />
+        <button id="btn1">Turn on dark mode</button>
+        <button id="btn2">Turn on light mode</button>
+    </form>
+    <!-- var has global scope -->
+     <!-- let has local scope -->
+    <p id="test">
+        Thanks for registration !!
+    </p>
+</body>
+<script>
+    let btn1 = document.getElementById("btn1");
+    let btn2 = document.getElementById("btn2");
+    let body = document.getElementById("body");
+
+    btn1.addEventListener("click", () => {
+        btn1.style.color = "yellow";
+        body.style.backgroundColor = "black";
+        btn1.disabled = true;        
+    });
+
+    btn2.addEventListener("doubleclick", () => {
+        btn2.style.color = "yellow";
+        body.style.backgroundColor = "white";
+        btn2.disabled = true;
+    });
+
+</script>
+</html>
